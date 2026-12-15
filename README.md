@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Akshat
 
-<!--
-**akshat-rep-478/akshat-rep-478** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm building machine learning from scratch, in public.
+BSc in Applied Statistics and Data Science, based in Hyderabad.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[numpy-ml-from-scratch](https://github.com/akshat-rep-478/numpy-ml-from-scratch)**: linear and logistic regression with
+  NumPy, next a decision tree and k-means.
+- **[python-patterns](https://github.com/akshat-rep-478/python-patterns)**: decorators, generators and context managers.
+
+## Next
+
+Deploying a small forecasting service with FastAPI and Docker (starting
+December 2026).
+
+## Looking for
+
+Remote ML engineer internships and junior roles.
+
+## Say hello
+
+[LinkedIn](https://www.linkedin.com/in/akshat-kumar-01691a215/)
